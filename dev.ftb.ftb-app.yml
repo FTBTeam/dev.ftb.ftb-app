@@ -60,8 +60,8 @@ modules:
     sources:
       - type: file
         dest-filename: FTB-App-linux-setup.AppImage
-        url: https://piston.feed-the-beast.com/app/ftb-app-linux-1.30.3-x86_64.AppImage
-        sha512: 44b4c8a3926ba7fc9944d08376a96f34546eb04d0aaf9e6fb8ab0fc0f9d994dbad493352780719286a3cff669d19bf9db09a91abb0a1acf09a22080079708dd0
+        url: https://piston.feed-the-beast.com/app/ftb-app-linux-1.31.0-beta.406-x86_64.AppImage
+        sha512: 21903e6f431cfaa884b82d22e760f5a02dc8f48a9038d14134fb1a2267a136883f42a60f0480cc671fb6f54715841e111b610ed76280b5920a835ede9298fdf9
         only-arches:
           - x86_64
         x-checker-data:
@@ -70,8 +70,8 @@ modules:
 
       - type: file
         dest-filename: FTB-App-linux-setup.AppImage
-        url: https://piston.feed-the-beast.com/app/ftb-app-linux-1.30.3-arm64.AppImage
-        sha512: d7e700278ad10de82d899255435906c98d0aa0fea902367e06f5dbeb70b921356f32ed3763801a7cc281ce747734cb012bb0acacdf5b5f7a009f2491f53679a0
+        url: https://piston.feed-the-beast.com/app/ftb-app-linux-1.31.0-beta.406-arm64.AppImage
+        sha512: d60c5e9c7839003f594e30f030d431a301a9217d76d0376f152c682286555dd513ccc075f3b01820fc309b57c0372660565a345a2882d172b5134ae08c9ad293
         only-arches:
           - aarch64
         x-checker-data:
