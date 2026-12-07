@@ -17,7 +17,7 @@ finish-args:
   - --share=network
   - --filesystem=~/.ftba:create # Home folder for the FTB App
   - --filesystem=xdg-run/app/com.discordapp.Discord:create # Needed for mods that integrate with Discord RPC
-
+  - --talk-name=org.freedesktop.secrets   # keyring access (GNOME Keyring, KWallet, KeePassXC, etc.)
   - --env=XCURSOR_PATH=/run/host/user-share/icons:/run/host/share/icons
 
 modules:
@@ -105,5 +105,5 @@ modules:
 
             rm -f ~/.ftba/app.pid # Temp fix for --ignore-pid-checks not working
             echo "Passing the following flags to electron:" "$@"
-            exec zypak-wrapper /app/bin/ftb-app/ftb-app "$@" --ignore-pid-checks --ozone-platform=x11
+            exec zypak-wrapper /app/bin/ftb-app/ftb-app "$@" --ignore-pid-checks --ozone-platform=x11 --password-store=gnome-libsecret
         dest-filename: ftb.sh
